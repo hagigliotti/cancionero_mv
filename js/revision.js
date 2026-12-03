@@ -85,9 +85,9 @@ const REV_HUELLA="db54e294";let rev=null;function revLibroGuardado(){try{return 
     <div class="rev-meta">
       <div>\u270D\uFE0F <b>${escapeHtml(e.autor)}</b> \xB7 ${escapeHtml(e.fecha||"")} \xB7 ${escapeHtml(e.idioma)}</div>
       ${r("Partitura",e.adjuntos?.partitura)}${r("MP3",e.adjuntos?.mp3)}
-      <div>\u{1F4D6} Se agrega a: <select id="revDestino" onchange="rev.destino=this.value">${s("cancionero","Cancionero MV")}${s("campamento","Campamento")}</select></div>
+      <div>\u{1F4D6} Se agrega a: <select id="revDestino" onchange="rev.destino=this.value">${s("cancionero","Cancionero MV")}${s("campamento","Campamento")}${s("canzoniere","Canzoniere")}</select></div>
     </div>
-    <div class="rev-datos">${i("Autor",a.autor)}${i("Compositor",a.compositor)}${i("Tonalidad",a.tonalidad)}${i("Comp\xE1s",a.compas)}${i("Tempo",a.tempo)}${i("A\xF1o",a.anio)}${i("Descripci\xF3n",a.descripcion)}</div>
+    <div class="rev-datos">${i("Autor",a.autor)}${i("Coautor",a.coautor)}${i("Traductor",a.traductor)}${i("Compositor",a.compositor)}${i("Tonalidad",a.tonalidad)}${i("Comp\xE1s",a.compas)}${i("Tempo",a.tempo)}${i("A\xF1o",a.anio)}${i("Descripci\xF3n",a.descripcion)}</div>
     <div class="lyrics rev-letra" id="revLetra">${renderLyrics(rev.letra)}</div>
     <div class="rev-acciones">
       <button type="button" class="ed-btn-gris rev-rechazar" ${dataAction("revRechazar")}>\u{1F5D1} Rechazar</button>
