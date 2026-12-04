@@ -171,7 +171,7 @@ const MANUAL_VERSION="2.108.8",MANUAL_FECHA="19/11/2026",MANUAL_CAPITULOS=[{id:"
       <ul>
         <li>Portada, barra de progreso, \u23EE \u23EF \u23ED, \u{1F500} aleatorio y \u{1F501} repetir (toda la lista / un solo canto).</li>
         <li><b>Con voz / Pista (playback)</b> cuando el canto tiene las dos versiones.</li>
-        <li>\u{1F319} <b>Temporizador</b> para que la m\xFAsica se detenga sola; \u{1F508} <b>conectar</b> a un parlante o auriculares Bluetooth.</li>
+        <li>\u{1F319} <b>Temporizador</b> para que la m\xFAsica se detenga sola; \u{1F508} <b>conectar</b> a un dispositivo: AirPlay o Chromecast, o los pasos para un parlante Bluetooth o Alexa.</li>
         <li>Debajo: <b>Letra</b>, <b>Cr\xE9ditos</b> y <b>Acerca del canto</b>.</li>
       </ul>
       <h4>Mientras us\xE1s la app</h4>
