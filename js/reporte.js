@@ -8,7 +8,7 @@
   "use strict";
 
   // === CONFIGURACION (se completa al desplegar el Worker, ver README del Worker) ===
-  var REPORT_ENDPOINT = ""; // p. ej. "https://cancionero-tickets.TU-SUBDOMINIO.workers.dev/report"
+  var REPORT_ENDPOINT = "https://cancionero-tickets.haginfinity.workers.dev/report"; // p. ej. "https://cancionero-tickets.TU-SUBDOMINIO.workers.dev/report"
   var TURNSTILE_SITE_KEY = ""; // clave PUBLICA de Cloudflare Turnstile (opcional, recomendada)
   // ================================================================================
 
